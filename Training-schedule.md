@@ -1,4 +1,4 @@
-### Banco de la República 2021 Iris Toolbox Training
+### Advanced Iris Toolbox Training for Banco de la República 2021
 # (Preliminary) Schedule
 
 ## Week 1 (August 2–6, 2021)
