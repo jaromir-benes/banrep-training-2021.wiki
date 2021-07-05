@@ -1,1 +1,3 @@
-Welcome to the banrep-training-2021 wiki!
+### Banco de la República 2021 Iris Toolbox Training
+
+* [Training schedule]
