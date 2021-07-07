@@ -1,7 +1,7 @@
 ### Advanced Iris Toolbox Training for Banco de la República 2021
 # (Preliminary) Schedule
 
-## Week 1 (August 2–6, 2021)
+## Week 1 (August 9–13, 2021)
 
 ### Balanced growth path models
 
