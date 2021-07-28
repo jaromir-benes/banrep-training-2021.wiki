@@ -30,9 +30,6 @@ Daily sessions 8:30am–10:15am and 10:45am–12:30pm Bogotá time
 
 ## Week 2 (September 6–10, 2021)
 
-### BGP
-
-### Kalman filtering in nonlinear models
 
 | Day | Lector | Topic | Details |
 |---|---|---|---|
