@@ -38,7 +38,7 @@ Daily sessions 8:30am–10:15am and 10:45am–12:30pm Bogotá time
 |Tuesday 8:30am–10:15am | JB | Balanced growth path | |
 |Tuesday 10:45am–12:30pm | JB | Balanced growth path | |
 |Wednesday 8:30am–10:15am | JB | Balanced growth path | |
-|Wednesday 10:45am–12:30pm | JB | Balanced growth path | |
+|Wednesday 10:45am–12:30pm | JB | Nonlinear conditioning and filtering | |
 |Thursday 8:30am–10:15am | JB | Nonlinear conditioning and filtering | |
 |Thursday 10:45am–12:30pm | JB | Nonlinear conditioning and filtering | |
 |Friday 8:30am–10:15am | JB | Nonlinear conditioning and filtering | |
