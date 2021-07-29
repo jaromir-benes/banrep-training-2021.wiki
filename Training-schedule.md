@@ -15,7 +15,7 @@ Daily sessions 8:30am–10:15am and 10:45am–12:30pm Bogotá time
 
 | Day | Lector | Topic | Details |
 |---|---|---|---|
-|Monday 8:30am–10:15am | JB | Nonlinear simulations | Stacked time method with first-order terminal condition <br/> Newton-Cauchy solver <br/> Efficient implementation <br/> Solver options |
+|Monday <br/>8:30am–10:15am | JB | Nonlinear simulations | Stacked time method with first-order terminal condition <br/> Newton-Cauchy solver <br/> Efficient implementation <br/> Solver options |
 |Monday 10:45am–12:30pm | JB | Nonlinear simulations | Simple semistructural model with sovereign risk <br/> Stock-flow and risk functions in semistructural models <br/> Model coding details |
 |Tuesday 8:30am–10:15am | JB | Nonlinear simulations | Steady state and balanced growth path <br/> Simple comparative static <br/> Intro to dynamic simulations <br/> First-order vs stacked-time simulations |
 |Tuesday 10:45am–12:30pm | JB | Nonlinear simulations | More complex nonlinear simulation experiments <br/> Anticipated vs unanticipated events, simulation frames, information sets <br/> Simulation plans and model inversion (exogenize/endogenize) |
