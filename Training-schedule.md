@@ -16,15 +16,15 @@ Daily sessions 8:30am–10:15am and 10:45am–12:30pm Bogotá time
 | Day | Lector | Topic | Details |
 |---|---|---|---|
 |Monday <br/>8:30am–10:15am | JB | Nonlinear simulations | Stacked time method with first-order terminal condition <br/> Newton-Cauchy solver <br/> Efficient implementation <br/> Solver options |
-|Monday 10:45am–12:30pm | JB | Nonlinear simulations | Simple semistructural model with sovereign risk <br/> Stock-flow and risk functions in semistructural models <br/> Model coding details |
-|Tuesday 8:30am–10:15am | JB | Nonlinear simulations | Steady state and balanced growth path <br/> Simple comparative static <br/> Intro to dynamic simulations <br/> First-order vs stacked-time simulations |
-|Tuesday 10:45am–12:30pm | JB | Nonlinear simulations | More complex nonlinear simulation experiments <br/> Anticipated vs unanticipated events, simulation frames, information sets <br/> Simulation plans and model inversion (exogenize/endogenize) |
-|Wednesday 8:30am–10:15am | JB | System priors | Quick conceptual intro to system priors <br/> Examples of system priors: sacrifice ratio, signal-to-noise, type 2 policy error <br/> Built-in implementation in IrisT <br/> Live example |
-|Wednesday 10:45am–12:30pm | MA | System priors | |
-|Thursday 8:30am–10:15am | MA | System priors | |
-|Thursday 10:45am–12:30pm | MA | System priors | |
-|Friday 8:30am–10:15am | MA | System priors | |
-|Friday 10:45am–12:30pm | MA | System priors | |
+|Monday <br/>10:45am–12:30pm | JB | Nonlinear simulations | Simple semistructural model with sovereign risk <br/> Stock-flow and risk functions in semistructural models <br/> Model coding details |
+|Tuesday <br/>8:30am–10:15am | JB | Nonlinear simulations | Steady state and balanced growth path <br/> Simple comparative static <br/> Intro to dynamic simulations <br/> First-order vs stacked-time simulations |
+|Tuesday <br/>10:45am–12:30pm | JB | Nonlinear simulations | More complex nonlinear simulation experiments <br/> Anticipated vs unanticipated events, simulation frames, information sets <br/> Simulation plans and model inversion (exogenize/endogenize) |
+|Wednesday <br/>8:30am–10:15am | JB | System priors | Quick conceptual intro to system priors <br/> Examples of system priors: sacrifice ratio, signal-to-noise, type 2 policy error <br/> Built-in implementation in IrisT <br/> Live example |
+|Wednesday <br/>10:45am–12:30pm | MA | System priors | |
+|Thursday <br/>8:30am–10:15am | MA | System priors | |
+|Thursday <br/>10:45am–12:30pm | MA | System priors | |
+|Friday <br/>8:30am–10:15am | MA | System priors | |
+|Friday <br/>10:45am–12:30pm | MA | System priors | |
 
 
 
@@ -33,13 +33,14 @@ Daily sessions 8:30am–10:15am and 10:45am–12:30pm Bogotá time
 
 | Day | Lector | Topic | Details |
 |---|---|---|---|
-|Monday 8:30am–10:15am | JB | Balanced growth path | |
-|Monday 10:45am–12:30pm | JB | Balanced growth path | |
-|Tuesday 8:30am–10:15am | JB | Balanced growth path | |
-|Tuesday 10:45am–12:30pm | JB | Balanced growth path | |
-|Wednesday 8:30am–10:15am | JB | Balanced growth path | |
-|Wednesday 10:45am–12:30pm | JB | Nonlinear conditioning and filtering | |
-|Thursday 8:30am–10:15am | JB | Nonlinear conditioning and filtering | |
-|Thursday 10:45am–12:30pm | JB | Nonlinear conditioning and filtering | |
-|Friday 8:30am–10:15am | JB | Nonlinear conditioning and filtering | |
-|Friday 10:45am–12:30pm | JB | Nonlinear conditioning and filtering | |
+|Monday <br/>8:30am–10:15am | JB | Balanced growth path | |
+|Monday <br/>10:45am–12:30pm | JB | Balanced growth path | |
+|Tuesday <br/>8:30am–10:15am | JB | Balanced growth path | |
+|Tuesday <br/>10:45am–12:30pm | JB | Balanced growth path | |
+|Wednesday <br/>8:30am–10:15am | JB | Balanced growth path | |
+|Wednesday <br/>10:45am–12:30pm | JB | Nonlinear conditioning and filtering | |
+|Thursday <br/>8:30am–10:15am | JB | Nonlinear conditioning and filtering | |
+|Thursday <br/>10:45am–12:30pm | JB | Nonlinear conditioning and filtering | |
+|Friday <br/>8:30am–10:15am | JB | Nonlinear conditioning and filtering | |
+|Friday <br/>10:45am–12:30pm | JB | Nonlinear conditioning and filtering | |
+
